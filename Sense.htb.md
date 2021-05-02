@@ -221,4 +221,4 @@ We fill in our info that we have in options, incl the change of the USERNAME to 
 
 And for some reason we are root! The user and root flags are free for grabs at their regular locations!!
 
-https://miro.medium.com/max/1400/1*7KZDCLctqn68qvdWQfAYUA.png
+![](https://miro.medium.com/max/1400/1*7KZDCLctqn68qvdWQfAYUA.png)
