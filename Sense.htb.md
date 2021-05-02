@@ -156,15 +156,15 @@ Nmap done: 1 IP address (1 host up) scanned in 237.06 seconds
 
 ## DIRBUSTER:
 
-![Sense%20htb%200c76c45dc7404130817c21c403179658/Untitled.png](Sense%20htb%200c76c45dc7404130817c21c403179658/Untitled.png)
+![](https://miro.medium.com/max/1400/1*xgRjleba5KNzha_KSOMqxA.png)
 
 Dirbuster gave us an interesting txt file called /system-users.txt:
 
-![Sense%20htb%200c76c45dc7404130817c21c403179658/Untitled%201.png](Sense%20htb%200c76c45dc7404130817c21c403179658/Untitled%201.png)
+![](https://miro.medium.com/max/1016/1*ZS9ljh2XNOTm523lGFr7JQ.png)
 
 Sweet let us login!
 
-![Sense%20htb%200c76c45dc7404130817c21c403179658/Untitled%202.png](Sense%20htb%200c76c45dc7404130817c21c403179658/Untitled%202.png)
+![](https://miro.medium.com/max/1400/1*Zb8Oax1XaVOMncWm-mh7dQ.png)
 
 Now that we can see the version info and we have some login credentials, let us check msfconsole to see if we can get a hit.
 
@@ -221,4 +221,4 @@ We fill in our info that we have in options, incl the change of the USERNAME to 
 
 And for some reason we are root! The user and root flags are free for grabs at their regular locations!!
 
-![Sense%20htb%200c76c45dc7404130817c21c403179658/Untitled%203.png](Sense%20htb%200c76c45dc7404130817c21c403179658/Untitled%203.png)
+https://miro.medium.com/max/1400/1*7KZDCLctqn68qvdWQfAYUA.png
