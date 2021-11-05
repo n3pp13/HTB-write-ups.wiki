@@ -80,7 +80,7 @@ found this exploit:
 
 [Offensive Security's Exploit Database Archive](https://www.exploit-db.com/exploits/50239)
 
-![](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/42218834-2165-4050-9f77-7ca63152b5bb/2021-11-05_12-37.png)
+![yey](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/42218834-2165-4050-9f77-7ca63152b5bb/2021-11-05_12-37.png)
 
 ```bash
 ❯ python3 strapiexpl.py http://api-prod.horizontall.htb  ─╯
