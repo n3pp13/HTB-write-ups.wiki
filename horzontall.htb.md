@@ -1512,6 +1512,8 @@ $
 
   **Laravel v8 (PHP v7.4.18)**
 
+# Exploit 2
+
 [https://github.com/nth347/CVE-2021-3129_exploit](https://github.com/nth347/CVE-2021-3129_exploit)
 
 First get the connection through ssh:
@@ -1596,6 +1598,8 @@ Check browser: 127.0.0.1:8000
 
 Now we see we have access to victim [localhost](http://localhost) thru our attackmachine.
 Time to execute the exploit:
+
+# Get root
 
 ```bash
 git clone https://github.com/nth347/CVE-2021-3129_exploit           ─╯
