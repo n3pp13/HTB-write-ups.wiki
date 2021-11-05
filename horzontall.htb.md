@@ -149,7 +149,7 @@ User.txt
 cat /home/user/developer/user/txt
 ```
 
-# Privesc
+# Enumeration with linpeas.sh
 
 linpeas - a part of it as my connection was problematic..
 
