@@ -61,6 +61,8 @@ OS and Service detection performed. Please report any incorrect results at https
 When we check out port 80 there is nothing showing on the webserver.
 Gobuster is giving errors on re-directs, there must be something like a subdomain.
 
+# Gobuster
+
 ```bash
 gobuster vhost --url  http://horizontall.htb -w /usr/share/seclists/Discovery/DNS/subdomains-top1million-110000.txt -t 150
 ```
@@ -75,6 +77,7 @@ run this on gobuster gives us:
 /reviews
 /admin
 
+# Exploit 1
 Inspecting the /adimin page gave us the version of strapi. 
 found this exploit: 
 
