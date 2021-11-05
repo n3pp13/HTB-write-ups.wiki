@@ -1376,6 +1376,8 @@ Binary file /var/log/journal/3cc9504f7ded4867a4c8ca16476b1378/user-1001.journal 
 
 Something on 127.0.0.1:8000
 
+# Curl localhost
+
 ```bash
 curl 127.0.0.1:8000
 ```
@@ -1513,6 +1515,8 @@ $
 [https://github.com/nth347/CVE-2021-3129_exploit](https://github.com/nth347/CVE-2021-3129_exploit)
 
 First get the connection through ssh:
+
+# SSH
 
 ```bash
 ❯ ssh-keygen                                 ─╯
